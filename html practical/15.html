@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Responsive News Portal</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f5;
+}
+
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    min-height: 20vh;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+nav {
+    background-color: #222;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.8rem 1.5rem;
+}
+
+nav a:hover {
+    background-color: #555;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.news {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    flex: 1 1 280px;
+    box-shadow: 0 2px 6px #ccc;
+}
+
+.news h2 {
+    color: navy;
+    font-size: 1.5rem;
+}
+
+.news p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #444;
+}
+
+.category {
+    color: red;
+    font-weight: bold;
+}
+
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    min-height: 10vh;
+}
+
+/* Tablet Breakpoint */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    .news {
+        flex: 1 1 45%;
+    }
+}
+
+/* Mobile Breakpoint */
+@media (max-width: 480px) {
+    header {
+        min-height: 15vh;
+        padding: 1rem;
+    }
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .container {
+        flex-direction: column;
+        width: 92%;
+    }
+
+    .news {
+        width: 100%;
+    }
+
+    .news h2 {
+        font-size: 1.2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>DAILY NEWS</h1>
+    <p>Your Source of Latest News and Updates</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Politics</a>
+    <a href="#">Sports</a>
+    <a href="#">Technology</a>
+    <a href="#">Entertainment</a>
+</nav>
+
+<div class="container">
+
+    <div class="news">
+        <p class="category">POLITICS</p>
+        <h2>Latest Political News</h2>
+        <p>
+            Get the latest updates about government policies,
+            elections and important political developments.
+        </p>
+        <p>Published: Today</p>
+    </div>
+
+    <div class="news">
+        <p class="category">SPORTS</p>
+        <h2>Sports Updates</h2>
+        <p>
+            Read about cricket, football, tournaments,
+            player performances and sporting events.
+        </p>
+        <p>Published: Today</p>
+    </div>
+
+    <div class="news">
+        <p class="category">TECHNOLOGY</p>
+        <h2>Technology News</h2>
+        <p>
+            Explore the latest developments in artificial
+            intelligence, computers and modern technology.
+        </p>
+        <p>Published: Today</p>
+    </div>
+
+    <div class="news">
+        <p class="category">EDUCATION</p>
+        <h2>Education Updates</h2>
+        <p>
+            Find information about examinations, admissions,
+            scholarships and educational opportunities.
+        </p>
+        <p>Published: Today</p>
+    </div>
+
+    <div class="news">
+        <p class="category">ENTERTAINMENT</p>
+        <h2>Entertainment News</h2>
+        <p>
+            Discover the latest movie releases, celebrity
+            updates and entertainment stories.
+        </p>
+        <p>Published: Today</p>
+    </div>
+
+    <div class="news">
+        <p class="category">BUSINESS</p>
+        <h2>Business Updates</h2>
+        <p>
+            Stay informed about markets, companies,
+            finance and business developments.
+        </p>
+        <p>Published: Today</p>
+    </div>
+
+</div>
+
+<footer>
+    <h3>DAILY NEWS PORTAL</h3>
+    <p>Created using HTML and Responsive CSS</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Profile</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eaf2f8;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    color: #333;
+}
+
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+.container {
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 900px;
+    box-shadow: 0 3px 8px #bbb;
+}
+
+/* Element Selector */
+h2 {
+    color: darkblue;
+    border-bottom: 2px solid blue;
+    padding-bottom: 8px;
+}
+
+/* Class Selector */
+.highlight {
+    color: green;
+    font-weight: bold;
+}
+
+/* ID Selector */
+#student {
+    color: red;
+    font-size: 22px;
+}
+
+/* Attribute Selector */
+input[type="text"] {
+    padding: 10px;
+    border: 2px solid blue;
+    width: 100%;
+}
+
+/* Combined Selector */
+.container p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Specificity Example */
+p {
+    color: gray;
+}
+
+.highlight {
+    color: green;
+}
+
+#student {
+    color: red;
+}
+
+/* Inheritance */
+.container {
+    font-family: Georgia, serif;
+}
+
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+label {
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>STUDENT PROFILE</h1>
+    <p style="color:white;">Welcome to My Profile Page</p>
+</header>
+
+<div class="container">
+
+    <h2>Personal Information</h2>
+
+    <p id="student">Name: Divyanshu</p>
+
+    <p class="highlight">Course: Bachelor of Technology</p>
+
+    <p>Branch: Computer Science Engineering</p>
+
+    <p>Year: First Year</p>
+
+    <p>College: CHITKARA UNIVERSITY</p>
+
+</div>
+
+<div class="container">
+
+    <h2>Student Details</h2>
+
+    <p class="highlight">Roll Number: 68</p>
+
+    <p>Email: Divyanshu@example.com</p>
+
+    <p>Address: Chandigarh, India</p>
+
+    <p>Hobbies: Reading, Coding and Sports</p>
+
+</div>
+
+<div class="container">
+
+    <h2>Academic Information</h2>
+
+    <p>Previous Qualification: 12th Standard</p>
+
+    <p>Academic Interest: Programming and Technology</p>
+
+    <p class="highlight">Favourite Subject: Computer Science</p>
+
+    <p>Career Goal: Software Developer</p>
+
+</div>
+
+<div class="container">
+
+    <h2>CSS Selector Demonstration</h2>
+
+    <p>Element Selector: Styles all paragraph elements.</p>
+
+    <p class="highlight">
+        Class Selector: Applies green color and bold text.
+    </p>
+
+    <p id="student">
+        ID Selector: Applies red color and larger font.
+    </p>
+
+    <p>Combined Selector: Styles paragraphs inside containers.</p>
+
+    <p class="highlight">
+        Specificity: ID selector has higher priority than class
+        and element selectors.
+    </p>
+
+    <p>
+        Inheritance: Child elements inherit properties such
+        as font family and text color from their parent.
+    </p>
+
+</div>
+
+<div class="container">
+
+    <h2>Contact Student</h2>
+
+    <form>
+        <label>Enter Your Name:</label><br><br>
+        <input type="text" placeholder="Your Name"><br><br>
+
+        <label>Enter Your Email:</label><br><br>
+        <input type="text" placeholder="Your Email"><br><br>
+
+        <label>Enter Your Message:</label><br><br>
+        <input type="text" placeholder="Your Message">
+    </form>
+
+</div>
+
+<div class="container">
+    <h2>Conclusion</h2>
+
+    <p>
+        CSS selectors help in applying styles to different
+        HTML elements. Specificity determines which CSS
+        rule gets priority, while inheritance allows child
+        elements to receive selected properties from parent
+        elements. These concepts help create organized
+        and attractive webpages.
+    </p>
+</div>
+
+<footer>
+    <h3>Student Profile Webpage</h3>
+    <p style="color:white;">Created using HTML and CSS</p>
+</footer>
+
+</body>
+</html>

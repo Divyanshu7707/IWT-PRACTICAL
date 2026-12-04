@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Responsive Food Menu</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: darkred;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+h2 {
+    color: darkred;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    padding: 30px;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    min-height: 300px;
+    padding: 20px;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    text-align: center;
+    flex: 1 1 220px;
+    max-width: 280px;
+}
+
+.card h3 {
+    color: darkred;
+}
+
+.card p {
+    line-height: 1.6;
+    color: #555;
+}
+
+.price {
+    color: green;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+button {
+    background-color: darkred;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+}
+
+.card:hover {
+    background-color: #fff0f0;
+    transform: translateY(-5px);
+}
+
+footer {
+    background-color: darkred;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>FOOD WORLD</h1>
+    <p>Delicious Food For Everyone</p>
+</header>
+
+<h2>Our Food Menu</h2>
+
+<div class="container">
+
+    <div class="card">
+        <h3>Pizza</h3>
+        <p>Delicious cheese pizza with fresh vegetables and toppings.</p>
+        <p class="price">₹199</p>
+        <button>Order Now</button>
+    </div>
+
+    <div class="card">
+        <h3>Burger</h3>
+        <p>Fresh burger with crispy patty, cheese and special sauce.</p>
+        <p class="price">₹99</p>
+        <button>Order Now</button>
+    </div>
+
+    <div class="card">
+        <h3>Pasta</h3>
+        <p>Creamy pasta prepared with delicious herbs and spices.</p>
+        <p class="price">₹149</p>
+        <button>Order Now</button>
+    </div>
+
+    <div class="card">
+        <h3>Sandwich</h3>
+        <p>Healthy sandwich filled with vegetables and cheese.</p>
+        <p class="price">₹79</p>
+        <button>Order Now</button>
+    </div>
+
+    <div class="card">
+        <h3>French Fries</h3>
+        <p>Hot and crispy potato fries served with tomato sauce.</p>
+        <p class="price">₹89</p>
+        <button>Order Now</button>
+    </div>
+
+    <div class="card">
+        <h3>Cold Coffee</h3>
+        <p>Refreshing cold coffee prepared with milk and chocolate.</p>
+        <p class="price">₹119</p>
+        <button>Order Now</button>
+    </div>
+
+</div>
+
+<h2>Why Choose Us?</h2>
+
+<div class="container">
+    <div class="card">
+        <h3>Fresh Food</h3>
+        <p>We prepare food using fresh and quality ingredients.</p>
+    </div>
+
+    <div class="card">
+        <h3>Fast Delivery</h3>
+        <p>We provide quick and reliable food delivery services.</p>
+    </div>
+
+    <div class="card">
+        <h3>Affordable Price</h3>
+        <p>Enjoy delicious meals at reasonable prices.</p>
+    </div>
+</div>
+
+<footer>
+    <h3>FOOD WORLD</h3>
+    <p>Created using HTML and CSS Flexbox</p>
+</footer>
+
+</body>
+</html>
