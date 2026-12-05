@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h1 align="center">STUDENT REGISTRATION FORM</h1>
+    <hr>
+    <p align="center">
+        Please fill in all the required details carefully
+        to complete your student registration.
+    </p>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend><b>Personal Information</b></legend>
+
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name"
+                  
+                   pattern="[A-Za-z ]{3,40}"
+                   minlength="3" maxlength="40"
+                   required>
+            <br><br>
+<img src="photo.jpg" align="right"hspace="50"height="270"/>
+
+
+
+
+
+            <label for="father">Father's Name:</label><br>
+            <input type="text" id="father" name="father"
+                   
+                   pattern="[A-Za-z ]{3,40}"
+                   required minlength="3" maxlength="40">
+            <br><br>
+
+            <label for="mother">Mother's Name:</label><br>
+            <input type="text" id="mother" name="mother"
+                   placeholder="Enter mother's name"
+                   pattern="[A-Za-z ]{3,40}"
+                   required minlength="3" maxlength="40">
+            <br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob"
+                   min="1990-01-01" max="2010-12-31"
+                   required>
+            <br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender"
+                   value="Male" required>
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender"
+                   value="Female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender"
+                   value="Other">
+            <label for="other">Other</label>
+            <br><br>
+
+            <label for="nationality">Nationality:</label><br>
+            <input type="text" id="nationality"
+                   name="nationality" value="Indian"
+                   required maxlength="30">
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Contact Information</b></legend>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email"
+                   placeholder="example@gmail.com"
+                   maxlength="60" required>
+            <br><br>
+
+            <label for="phone">Mobile Number:</label><br>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="Enter 10-digit mobile number"
+                   pattern="[0-9]{10}"
+                   minlength="10" maxlength="10"
+                   required>
+            <br><br>
+
+            <label for="address">Permanent Address:</label><br>
+            <textarea id="address" name="address"
+                      rows="4" cols="40"
+                      placeholder="Enter your complete address"
+                      minlength="10" maxlength="200"
+                      required></textarea>
+            <br><br>
+
+            <label for="city">City:</label><br>
+            <input type="text" id="city" name="city"
+                   placeholder="Enter your city"
+                   minlength="2" maxlength="40"
+                   required>
+            <br><br>
+
+            <label for="pincode">PIN Code:</label><br>
+            <input type="text" id="pincode" name="pincode"
+                   pattern="[0-9]{6}"
+                   placeholder="6-digit PIN code"
+                   required>
+            <br><br>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend><b>Academic Information</b></legend>
+
+            <label for="course">Select Course:</label><br>
+            <select id="course" name="course" required>
+                <option value="">-- Select Course --</option>
+                <option value="CSE">Computer Science Engineering</option>
+                <option value="AIML">AI and Machine Learning</option>
+                <option value="IT">Information Technology</option>
+                <option value="ECE">Electronics and Communication</option>
+                <option value="ME">Mechanical Engineering</option>
+            </select>
+            <br><br>
+            <label for="roll">Roll Number:</label><br>
+            <input type="text" id="roll" name="roll"
+                   placeholder="Enter roll number"
+                   pattern="[A-Za-z0-9-]{3,15}"
+                   minlength="3" maxlength="15"
+                   required>
+            <br><br>
+            <label for="school">Previous School/College:</label><br>
+            <input type="text" id="school" name="school"
+                   placeholder="Enter previous institution"
+                   minlength="2" maxlength="80"
+                   required>
+            <br><br>
+            <label for="marks">Class 12th Percentage:</label><br>
+            <input type="number" id="marks" name="marks"
+                   min="0" max="100" step="0.01"
+                   placeholder="Enter percentage"
+                   required>
+            <br><br>
+            <label for="year">Admission Year:</label><br>
+            <input type="number" id="year" name="year"
+                   min="2020" max="2035"
+                   value="2026" required>
+            <br><br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><b>Account Information</b></legend>
+            <label for="username">Create Username:</label><br>
+            <input type="text" id="username" name="username"
+                   pattern="[A-Za-z0-9_]{5,15}"
+                   minlength="5" maxlength="15"
+                   placeholder="5-15 letters, digits or underscores"
+                   required>
+            <br><br>
+            <label for="password">Create Password:</label><br>
+            <input type="password" id="password" name="password"
+                   minlength="8" maxlength="20"
+                   placeholder="Minimum 8 characters"
+                   required>
+            <br><br>
+            <label for="confirm">Confirm Password:</label><br>
+            <input type="password" id="confirm" name="confirm"
+                   minlength="8" maxlength="20"
+                   placeholder="Re-enter your password"
+                   required>
+            <br><br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><b>Declaration</b></legend>
+            <p>
+                I hereby declare that the information provided
+                in this registration form is true and correct
+                to the best of my knowledge. I agree to follow
+                the rules and regulations of the institution.
+            </p>
+            <input type="checkbox" id="terms" name="terms"
+                   required>
+            <label for="terms">
+                I agree to the terms and conditions.
+            </label>
+            <br><br>
+            <input type="checkbox" id="accuracy" name="accuracy"
+                   required>
+            <label for="accuracy">
+                I confirm that the information provided is correct.
+            </label>
+            <br><br>
+        </fieldset>
+        <br>
+        <div align="center">
+            <button type="submit">Submit Registration</button>
+            &nbsp;&nbsp;
+            <button type="reset">Reset Form</button>
+        </div>
+    </form>
+    <hr>
+    <p align="center">
+        <b>Thank you for registering!</b><br>
+        Please verify all information before submitting.
+    </p>
+</body>
+</html>
